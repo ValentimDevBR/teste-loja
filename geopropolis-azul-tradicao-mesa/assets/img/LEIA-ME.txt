@@ -1,0 +1,4 @@
+produto-hero.png        frasco da hero (720x960, fundo transparente)   [já incluído]
+rotulo-propolis-azul.png rótulo usado na seção "Origem"                [já incluído]
+og-image.jpg             1200x630, pré-visualização em redes sociais   [adicionar]
+favicon.png              512x512                                       [adicionar]
